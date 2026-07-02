@@ -1,0 +1,24 @@
+# Build directory
+build/
+
+# Compiled executables and app bundles
+*.app
+*.o
+*.out
+
+# Dynamic libraries (Emulator cores)
+*.dylib
+*.dll
+*.so
+
+# ROMs and game data (Avoid copyright issues and large file sizes)
+*.zip
+*.7z
+*.rar
+*.bin
+*.iso
+
+# IDE and OS files
+.DS_Store
+.idea/
+.vscode/
